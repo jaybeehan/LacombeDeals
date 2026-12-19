@@ -1,0 +1,24 @@
+{
+ "postal_code": "T4L2N3",
+ "town": "Lacombe",
+ "groceries": {
+  "ok": true,
+  "updated": "2026-12-19T17:05:22.061201+00:00",
+  "stats": {
+   "flyers": 9,
+   "items": 656,
+   "flyer_items": 1236,
+   "history_points": 6164,
+   "history_since": "2026-10-24"
+  }
+ },
+ "restaurants": {
+  "ok": true,
+  "updated": "2026-12-19T17:05:22.061201+00:00",
+  "stats": {
+   "rfd_posts_checked": 14,
+   "rfd_kept": 18
+  }
+ },
+ "updated": "2026-12-19T17:05:22.061201+00:00"
+}
